@@ -1,0 +1,39 @@
+# ============================================================
+# .gitignore for XUnity.AutoTranslator Installer Project
+# ============================================================
+
+# --- BepInEx Runtime Binaries (too large / 3rd party) ---
+# Users should download these from official sources
+BepInEx/core/
+BepInEx/cache/
+BepInEx_win_x86_5.4.23.5/core/
+BepInEx_win_x86_5.4.23.5/cache/
+BepInEx-Unity.IL2CPP-win-x64-*/
+BepInEx-Unity.IL2CPP-win-x86-*/
+
+# --- Windows DLL binaries ---
+# Download from BepInEx releases
+winhttp.dll
+BepInEx_win_x86_5.4.23.5/winhttp.dll
+
+# --- Logs ---
+*.log
+LogOutput.log
+
+# --- Auto-generated translation cache ---
+BepInEx/Translation/**/
+!BepInEx/Translation/.gitkeep
+
+# --- User-specific game data ---
+Save/
+*.save
+
+# --- OS files ---
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Editors ---
+.vscode/
+*.suo
+*.user
